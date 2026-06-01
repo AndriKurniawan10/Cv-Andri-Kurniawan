@@ -1,5 +1,5 @@
 /* ========================================
-   SCRIPT.JS - JavaScript Interactif
+   SCRIPT.JS - JavaScript Interaktif
    ======================================== */
 
 // Smooth scroll untuk semua link dengan href #
