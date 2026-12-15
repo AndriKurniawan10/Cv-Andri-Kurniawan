@@ -1,413 +1,148 @@
 <!DOCTYPE html>
 <html lang="id">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Andri Kurniawan - Full Stack Web Developer</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/layout.css">
-    <link rel="stylesheet" href="css/responsive.css">    <link rel="icon" href="img/foto.jpg" type="image/png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio Andri Kurniawan — Web Developer dan IT Support. Pengembangan web, sistem informasi, troubleshooting, dan teknologi.">
+  <meta name="theme-color" content="#080d1a">
+  <title>Andri Kurniawan — Web Developer & IT Support</title>
+  <link rel="icon" href="img/foto.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <!-- Navigation Bar -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <span class="logo-icon">H</span>
-                <span class="logo-text">HAYYOUWE</span>
-            </div>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#services" class="nav-link">Services</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            <button class="btn-download">Download CV ↓</button>
-        </div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a class="brand" href="#home" aria-label="Andri Kurniawan, beranda"><span class="brand-mark">A<span>.</span></span><span class="brand-name">ANDRI KURNIAWAN</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka navigasi" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">Tentang</a>
+        <a href="#experience">Pengalaman</a>
+        <a href="#skills">Keahlian</a>
+        <a href="#projects">Proyek</a>
+        <a href="#contact" class="nav-contact">Hubungi Saya <span>↗</span></a>
+      </div>
     </nav>
+  </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-badge">
-                    <span class="badge-dot">●</span>
-                    Hello, I'm
-                </div>
-                <h1 class="hero-title">Full Stack<br><span class="gradient-text">Web Developer</span></h1>
-                <p class="hero-description">Saya membangun aplikasi web modern dan responsif dengan teknologi terbaru untuk menciptakan pengalaman pengguna yang luar biasa.</p>
-                <div class="hero-buttons">
-                    <button class="btn-primary">Lihat Project Saya →</button>
-                    <button class="btn-secondary">Hubungi Saya →</button>
-                </div>
-                <div class="hero-social">
-                    <p>Temukan saya di:</p>
-                    <div class="social-links">
-                        <a href="https://github.com/AndriKurniawan10" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/andrikurniawan10" target="_blank"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
-                        <a href="mailto:andrikurr10@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="hero-image">
-                <div class="image-wrapper">
-                    <img src="img/foto.jpg" alt="Andri Kurniawan">
-                    <div class="floating-card card-1">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <div class="floating-card card-2">
-                        <span>JS</span>
-                    </div>
-                    <div class="floating-card card-3">
-                        <i class="fas fa-heart"></i>
-                    </div>
-                </div>
-            </div>
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-grid container">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="status-dot"></span> PORTFOLIO PRIBADI <span class="eyebrow-line"></span> 2026</div>
+          <p class="hero-kicker">Halo, saya</p>
+          <h1>Andri <span class="gradient-text">Kurniawan.</span></h1>
+          <h2>Web Developer <span class="muted-separator">/</span> IT Support</h2>
+          <p class="hero-description">Saya membangun solusi digital melalui pengembangan web, sistem informasi, dan dukungan teknologi. Senang memecahkan masalah dan mengubah ide menjadi sesuatu yang bermanfaat.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Jelajahi Proyek <span>↗</span></a>
+            <a class="button button-secondary" href="#contact">Hubungi Saya</a>
+          </div>
+          <div class="hero-meta">
+            <span><i class="meta-icon">⌖</i> Pandeglang, Banten</span>
+            <span><i class="meta-icon">✳</i> S1 Informatika</span>
+          </div>
         </div>
+        <div class="hero-visual reveal">
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+          <div class="profile-frame">
+            <div class="profile-glow"></div>
+            <img src="img/foto.jpg" alt="Foto profil Andri Kurniawan" class="profile-photo">
+            <div class="profile-caption"><span class="caption-line"></span><span>BUILD · LEARN · IMPROVE</span></div>
+          </div>
+          <div class="floating-card floating-code"><span class="float-icon">&lt;/&gt;</span><div><strong>Web Development</strong><small>Laravel · PHP · JavaScript</small></div></div>
+          <div class="floating-card floating-support"><span class="float-icon">⌘</span><div><strong>IT Support</strong><small>Troubleshooting · Networking</small></div></div>
+          <div class="visual-index">01 <span>/</span> 05</div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span class="hero-bottom-note">Mengembangkan kemampuan, satu proyek dalam satu waktu.</span></div>
     </section>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <div class="container">
-            <h2 class="section-title">Mengenal Lebih Dekat</h2>
-            
-            <div class="about-grid">
-                <div class="about-card">
-                    <div class="about-image">
-                        <img src="img/foto.jpg" alt="Andri">
-                        <div class="code-overlay">
-                            <pre>const developer = {
-  name: 'Andri Kurniawan',
-  focus: 'Full Stack',
-  passion: 'Web Dev'
-}</pre>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="about-content">
-                    <h3 class="about-heading">Nama</h3>
-                    <p class="about-name">Andri Kurniawan</p>
-
-                    <div class="about-info">
-                        <div class="info-box">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <h4>Lokasi</h4>
-                                <p>Pandeglang, Banten</p>
-                            </div>
-                        </div>
-                        <div class="info-box">
-                            <i class="fas fa-briefcase"></i>
-                            <div>
-                                <h4>Email</h4>
-                                <p>andrikurr10@gmail.com</p>
-                            </div>
-                        </div>
-                        <div class="info-box">
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <h4>Telepon</h4>
-                                <p>+62 898-4991-467</p>
-                            </div>
-                        </div>
-                        <div class="info-box">
-                            <i class="fas fa-briefcase"></i>
-                            <div>
-                                <h4>Freelance</h4>
-                                <p>Tersedia</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <p class="about-text">Fresh Graduate S1 Informatika Universitas Faletehan yang bersemangat membangun solusi digital inovatif. Berpengalaman dalam pengembangan web full-stack dengan fokus pada user experience dan performance optimization.</p>
-
-                    <button class="btn-primary">Selengkapnya Tentang Saya →</button>
-                </div>
-            </div>
+    <section class="section container" id="about">
+      <div class="section-heading reveal"><span class="section-number">01 / ABOUT</span><h2>Mengenal <span class="gradient-text">Saya</span></h2></div>
+      <div class="about-layout">
+        <div class="about-intro panel reveal">
+          <span class="panel-label">PROFIL SINGKAT</span>
+          <h3>Menghubungkan teknologi dengan <span class="gradient-text">solusi nyata.</span></h3>
+          <p>Fresh Graduate S1 Informatika Universitas Faletehan yang memiliki minat di bidang Web Development, IT Support, dan Sistem Informasi. Berpengalaman mengembangkan aplikasi berbasis web serta memiliki kemampuan troubleshooting perangkat keras dan lunak.</p>
+          <p class="about-secondary">Saya tertarik mempelajari teknologi baru, bekerja secara kolaboratif, dan mengembangkan solusi yang membantu kebutuhan pengguna maupun operasional.</p>
         </div>
+        <div class="about-side reveal">
+          <div class="info-card"><span class="info-icon">⌁</span><div><small>FOKUS UTAMA</small><strong>Web Development & IT Support</strong></div></div>
+          <div class="info-card"><span class="info-icon">▤</span><div><small>PENDIDIKAN</small><strong>S1 Informatika — Universitas Faletehan</strong><em>2021 — 2025</em></div></div>
+          <div class="info-card"><span class="info-icon">◎</span><div><small>LOKASI</small><strong>Pandeglang, Banten, Indonesia</strong></div></div>
+          <div class="info-card"><span class="info-icon">↗</span><div><small>GITHUB</small><a href="https://github.com/AndriKurniawan10" target="_blank" rel="noopener noreferrer">github.com/AndriKurniawan10</a></div></div>
+        </div>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section class="skills" id="skills">
-        <div class="container">
-            <h2 class="section-title">Skill & Teknologi</h2>
-            
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <div class="skill-header">
-                        <h3>HTML</h3>
-                        <span class="skill-percent">95%</span>
-                    </div>
-                    <div class="progress-bar">
-                        <div class="progress" style="width: 95%"></div>
-                    </div>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-header">
-                        <h3>CSS (Tailwind)</h3>
-                        <span class="skill-percent">90%</span>
-                    </div>
-                    <div class="progress-bar">
-                        <div class="progress" style="width: 90%"></div>
-                    </div>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-header">
-                        <h3>JavaScript</h3>
-                        <span class="skill-percent">85%</span>
-                    </div>
-                    <div class="progress-bar">
-                        <div class="progress" style="width: 85%"></div>
-                    </div>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-header">
-                        <h3>Laravel</h3>
-                        <span class="skill-percent">90%</span>
-                    </div>
-                    <div class="progress-bar">
-                        <div class="progress" style="width: 90%"></div>
-                    </div>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-header">
-                        <h3>PHP</h3>
-                        <span class="skill-percent">85%</span>
-                    </div>
-                    <div class="progress-bar">
-                        <div class="progress" style="width: 85%"></div>
-                    </div>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-header">
-                        <h3>MySQL</h3>
-                        <span class="skill-percent">80%</span>
-                    </div>
-                    <div class="progress-bar">
-                        <div class="progress" style="width: 80%"></div>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="section container" id="experience">
+      <div class="section-heading reveal"><span class="section-number">02 / JOURNEY</span><h2>Pengalaman & <span class="gradient-text">Pendidikan</span></h2></div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-marker"></div><div class="timeline-date">PENGALAMAN KERJA · 6 BULAN</div>
+          <div class="timeline-card"><div class="timeline-top"><div><h3>Fasilitas Umum (Magang)</h3><p class="timeline-place">Rutan Kelas IIB Pandeglang</p></div><span class="timeline-chip">IT & OPERASIONAL</span></div>
+          <p>Membantu operasional fasilitas dan perangkat kerja, melakukan pengecekan kebutuhan teknis, serta mendukung kelancaran aktivitas harian.</p></div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-marker"></div><div class="timeline-date">2021 — 2025</div>
+          <div class="timeline-card"><div class="timeline-top"><div><h3>S1 Informatika</h3><p class="timeline-place">Universitas Faletehan</p></div><span class="timeline-chip">PENDIDIKAN</span></div>
+          <p>Mempelajari dasar pengembangan perangkat lunak, pemrograman, basis data, dan sistem informasi.</p></div>
+        </article>
+      </div>
     </section>
 
-    <!-- Projects Section -->
-    <section class="projects" id="projects">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Project Terbaru Saya</h2>
-                <a href="#" class="view-all">Lihat Semua Project →</a>
-            </div>
-
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="img/dash.png" alt="Sistem Absensi">
-                        <span class="project-badge">Laravel</span>
-                    </div>
-                    <div class="project-content">
-                        <h3>Sistem Absensi Dosen</h3>
-                        <p>Sistem manajemen absensi berbasis web menggunakan Laravel untuk pengelolaan data kehadiran dosen secara real-time.</p>
-                        <div class="project-tags">
-                            <span class="tag">Laravel</span>
-                            <span class="tag">MySQL</span>
-                            <span class="tag">Bootstrap</span>
-                        </div>
-                        <a href="#" class="link-detail">Lihat Detail →</a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="img/login.png" alt="Business Girl E-Commerce">
-                        <span class="project-badge">Laravel + Tailwind</span>
-                    </div>
-                    <div class="project-content">
-                        <h3>BusinessGirl E-Commerce</h3>
-                        <p>Website e-commerce dengan fitur lengkap untuk penjualan produk fashion dengan payment gateway integration.</p>
-                        <div class="project-tags">
-                            <span class="tag">Laravel</span>
-                            <span class="tag">Tailwind</span>
-                            <span class="tag">MySQL</span>
-                        </div>
-                        <a href="#" class="link-detail">Lihat Detail →</a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="img/cety.jpg" alt="Hayyouwe Solutions">
-                        <span class="project-badge">HTML + Tailwind</span>
-                    </div>
-                    <div class="project-content">
-                        <h3>Hayyouwe Solutions</h3>
-                        <p>Website company profile modern untuk layanan digital solutions dengan design responsif dan SEO optimized.</p>
-                        <div class="project-tags">
-                            <span class="tag">HTML</span>
-                            <span class="tag">Tailwind</span>
-                            <span class="tag">JavaScript</span>
-                        </div>
-                        <a href="#" class="link-detail">Lihat Detail →</a>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="section container" id="skills">
+      <div class="section-heading reveal"><span class="section-number">03 / TOOLKIT</span><h2>Keahlian <span class="gradient-text">Teknis</span></h2></div>
+      <div class="skills-layout">
+        <div class="skill-panel panel reveal"><div class="skill-panel-head"><span class="panel-label">DEVELOPMENT</span><span class="skill-symbol">&lt;/&gt;</span></div><h3>Web Development</h3><p>Membangun aplikasi dan antarmuka web dengan teknologi berikut.</p><div class="tag-list"><span>Laravel</span><span>PHP</span><span>CodeIgniter</span><span>JavaScript</span><span>MySQL</span><span>HTML & CSS</span><span>Bootstrap</span></div></div>
+        <div class="skill-panel panel reveal"><div class="skill-panel-head"><span class="panel-label">TECHNICAL SUPPORT</span><span class="skill-symbol">⌘</span></div><h3>IT Support</h3><p>Mendukung kebutuhan perangkat, sistem operasi, dan konektivitas jaringan.</p><div class="tag-list"><span>Troubleshooting Hardware</span><span>Troubleshooting Software</span><span>Networking Dasar</span></div></div>
+        <div class="skill-panel panel reveal"><div class="skill-panel-head"><span class="panel-label">COLLABORATION</span><span class="skill-symbol">✳</span></div><h3>Soft Skills</h3><p>Kemampuan pendukung dalam menyelesaikan pekerjaan dan berkolaborasi.</p><div class="tag-list"><span>Problem Solving</span><span>Teamwork</span><span>Communication</span><span>Adaptability</span><span>Time Management</span><span>Responsibility</span></div></div>
+      </div>
     </section>
 
-    <!-- Services Section -->
-    <section class="services" id="services">
-        <div class="container">
-            <h2 class="section-title">Layanan Saya</h2>
-
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <h3>Web Development</h3>
-                    <p>Pengembangan website modern dengan teknologi terkini untuk berbagai kebutuhan bisnis Anda.</p>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-database"></i>
-                    </div>
-                    <h3>Backend Development</h3>
-                    <p>Membangun backend yang robust dengan database optimization dan API development.</p>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-pencil-ruler"></i>
-                    </div>
-                    <h3>UI/UX Design</h3>
-                    <p>Designing beautiful dan user-friendly interface untuk aplikasi web yang engaging.</p>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-tools"></i>
-                    </div>
-                    <h3>Maintenance</h3>
-                    <p>Support dan maintenance berkelanjutan untuk memastikan website Anda selalu optimal.</p>
-                </div>
-            </div>
-        </div>
+    <section class="section container" id="projects">
+      <div class="section-heading reveal"><span class="section-number">04 / SELECTED WORK</span><h2>Proyek <span class="gradient-text">Pilihan</span></h2><p class="section-description">Beberapa proyek pengembangan aplikasi dan sistem yang tercantum dalam portfolio.</p></div>
+      <div class="projects-grid">
+        <article class="project-card reveal"><div class="project-image"><img src="img/dash.png" alt="Tampilan dashboard sistem absensi dosen" loading="lazy"><span class="project-index">01</span></div><div class="project-body"><div class="project-type">WEB APPLICATION</div><h3>Sistem Absensi Dosen Berbasis Web</h3><p>Aplikasi absensi dosen berbasis web menggunakan Laravel untuk mengelola data kehadiran dan pelaporan secara efisien.</p><div class="tag-list compact"><span>Laravel</span><span>MySQL</span><span>PHP</span></div></div></article>
+        <article class="project-card reveal"><div class="project-image"><img src="img/login.png" alt="Tampilan login aplikasi absensi" loading="lazy"><span class="project-index">02</span></div><div class="project-body"><div class="project-type">ADMIN DASHBOARD</div><h3>Dashboard Admin Sistem Absensi</h3><p>Dashboard dinamis untuk monitoring data dosen, kehadiran, dan aktivitas sistem dengan visualisasi data.</p><div class="tag-list compact"><span>Laravel</span><span>JavaScript</span><span>Bootstrap</span></div></div></article>
+        <article class="project-card reveal"><div class="project-image"><img src="img/hasilt.png" alt="Dokumentasi hasil sistem absensi" loading="lazy"><span class="project-index">03</span></div><div class="project-body"><div class="project-type">FACE RECOGNITION</div><h3>Sistem Absensi Face Recognition</h3><p>Konsep sistem absensi menggunakan pengenalan wajah untuk mendukung akurasi pencatatan kehadiran.</p><div class="tag-list compact"><span>Face Recognition</span><span>Laravel</span><span>OpenCV</span></div></div></article>
+        <article class="project-card reveal"><div class="project-image"><img src="img/cety.jpg" alt="Dokumentasi antarmuka proyek e-commerce" loading="lazy"><span class="project-index">04</span></div><div class="project-body"><div class="project-type">E-COMMERCE</div><h3>Website E-Commerce</h3><p>Website penjualan online dengan pengelolaan produk, manajemen pengguna, transaksi, dan shopping cart.</p><div class="tag-list compact"><span>Laravel</span><span>MySQL</span><span>Bootstrap</span></div></div></article>
+      </div>
     </section>
 
-    <!-- Stats Section -->
-    <section class="stats">
-        <div class="container">
-            <div class="stats-grid">
-                <div class="stat-item">
-                    <h3 class="stat-number">10+</h3>
-                    <p class="stat-label">Project Selesai</p>
-                </div>
-                <div class="stat-item">
-                    <h3 class="stat-number">5+</h3>
-                    <p class="stat-label">Klien Puas</p>
-                </div>
-                <div class="stat-item">
-                    <h3 class="stat-number">1+</h3>
-                    <p class="stat-label">Tahun Pengalaman</p>
-                </div>
-                <div class="stat-item">
-                    <h3 class="stat-number">100%</h3>
-                    <p class="stat-label">Komitmen</p>
-                </div>
-            </div>
-        </div>
+    <section class="section container" id="credentials">
+      <div class="section-heading reveal"><span class="section-number">05 / CREDENTIALS</span><h2>Sertifikat & <span class="gradient-text">Dokumentasi</span></h2><p class="section-description">Kumpulan dokumentasi sertifikat dan tampilan proyek.</p></div>
+      <div class="gallery-block panel reveal"><div class="gallery-head"><div><span class="panel-label">CERTIFICATES</span><h3>Dokumentasi Sertifikat</h3></div><button class="text-button" data-gallery="certificates">Lihat semua <span>↗</span></button></div><div class="gallery-preview"><button class="gallery-thumb" data-gallery="certificates" data-index="0"><img src="img/sertif1.jpg" alt="Sertifikat 1" loading="lazy"></button><button class="gallery-thumb" data-gallery="certificates" data-index="1"><img src="img/sertif2.jpg" alt="Sertifikat 2" loading="lazy"></button><button class="gallery-thumb" data-gallery="certificates" data-index="2"><img src="img/sertif3.jpg" alt="Sertifikat 3" loading="lazy"></button></div></div>
+      <div class="gallery-block panel reveal"><div class="gallery-head"><div><span class="panel-label">PROJECT GALLERY</span><h3>Dokumentasi Proyek</h3></div><button class="text-button" data-gallery="projects">Lihat semua <span>↗</span></button></div><div class="gallery-preview"><button class="gallery-thumb" data-gallery="projects" data-index="0"><img src="img/login.png" alt="Login aplikasi" loading="lazy"></button><button class="gallery-thumb" data-gallery="projects" data-index="1"><img src="img/dash.png" alt="Dashboard aplikasi" loading="lazy"></button><button class="gallery-thumb" data-gallery="projects" data-index="2"><img src="img/input.png" alt="Form input data" loading="lazy"></button></div></div>
     </section>
 
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <div class="container">
-            <h2 class="section-title">Mari Berkolaborasi!</h2>
-            <p class="contact-subtitle">Punya project menarik? Hubungi saya untuk diskusi lebih lanjut</p>
-
-            <div class="contact-grid">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h4>Email</h4>
-                            <p>andrikurr10@gmail.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <h4>WhatsApp</h4>
-                            <p>+62 898-4991-467</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <h4>Lokasi</h4>
-                            <p>Pandeglang, Banten</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="contact-form">
-                    <form>
-                        <div class="form-group">
-                            <input type="text" placeholder="Nama Lengkap" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" placeholder="Email" required>
-                        </div>
-                        <div class="form-group">
-                            <textarea placeholder="Pesan" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="btn-primary">Kirim Pesan →</button>
-                    </form>
-                </div>
-            </div>
-        </div>
+    <section class="section container" id="organization">
+      <div class="section-heading reveal"><span class="section-number">06 / COMMUNITY</span><h2>Pengalaman <span class="gradient-text">Organisasi</span></h2></div>
+      <div class="organization-grid">
+        <article class="org-card reveal"><img src="img/him.jpeg" alt="Dokumentasi HIMANDER" loading="lazy"><div><span class="org-period">2022 — Sekarang</span><h3>Ketua — HIMANDER</h3><p>Memimpin organisasi HIMANDER dengan fokus pada pengembangan minat gaming dan esports di kampus, serta menyusun dan mengeksekusi event tournament Esport.</p></div></article>
+        <article class="org-card reveal"><img src="img/kai.PNG" alt="Dokumentasi Kajian Ilmiah" loading="lazy"><div><span class="org-period">2023</span><h3>Kominfo — Kajian Ilmiah</h3><p>Berperan dalam publikasi dan dokumentasi kegiatan diskusi ilmiah serta menyebarluaskan informasi melalui media sosial.</p></div></article>
+        <article class="org-card reveal"><img src="img/himp.PNG" alt="Dokumentasi HMPS" loading="lazy"><div><span class="org-period">2023</span><h3>Anggota PKM — HMPS</h3><p>Terlibat dalam pelaksanaan Program Kreativitas Mahasiswa (PKM), membantu penyusunan proposal, pelaporan, dan evaluasi program.</p></div></article>
+        <article class="org-card reveal"><img src="img/Td.jpg" alt="Dokumentasi Tarung Derajat" loading="lazy"><div><span class="org-period">2023</span><h3>Ketua — Tarung Derajat</h3><p>Memimpin organisasi olahraga dengan fokus pada pengembangan atlet, latihan teknik, kekompakan, dan disiplin tim.</p></div></article>
+        <article class="org-card reveal"><img src="img/seni.jpg" alt="Dokumentasi Sanggar Seni" loading="lazy"><div><span class="org-period">2023</span><h3>Anggota — Sanggar Seni</h3><p>Aktif mengikuti kegiatan seni tari tradisional dan modern serta berpartisipasi dalam berbagai kegiatan kampus.</p></div></article>
+        <article class="org-card reveal"><img src="img/g.jpeg" alt="Dokumentasi Gemala" loading="lazy"><div><span class="org-period">2023</span><h3>Kominfo — Gemala</h3><p>Bertanggung jawab atas publikasi konten dan dokumentasi kegiatan komunitas serta pengelolaan media sosial.</p></div></article>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <span class="logo-icon">H</span>
-                    <span class="logo-text">HAYYOUWE</span>
-                    <p>Membangun solusi digital yang membuat perbedaan</p>
-                </div>
-                <div class="footer-links">
-                    <a href="#">Home</a>
-                    <a href="#">About</a>
-                    <a href="#">Projects</a>
-                    <a href="#">Contact</a>
-                </div>
-                <div class="footer-social">
-                    <a href="https://github.com/AndriKurniawan10" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Andri Kurniawan. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner reveal"><span class="section-number">LET'S CONNECT</span><h2>Punya ide atau peluang<br>untuk <span class="gradient-text">berkolaborasi?</span></h2><p>Saya terbuka untuk diskusi, kesempatan kerja, dan kolaborasi di bidang teknologi.</p><div class="contact-actions"><a class="button button-primary" href="mailto:andrikurr10@gmail.com">Kirim Email <span>↗</span></a><a class="button button-secondary" href="https://wa.me/628984991467" target="_blank" rel="noopener noreferrer">WhatsApp</a></div><div class="social-links"><a href="https://github.com/AndriKurniawan10" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="mailto:andrikurr10@gmail.com">Email ↗</a></div></div>
+    </section>
+  </main>
 
-    <script src="script.js"></script>
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">A<span>.</span></span><span class="brand-name">ANDRI KURNIAWAN</span></a><p>© <span id="year"></span> Andri Kurniawan. Crafted with care.</p><a href="#home" class="back-top">Kembali ke atas ↑</a></div></footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" id="lightboxClose" aria-label="Tutup">×</button><button class="lightbox-arrow prev" id="lightboxPrev" aria-label="Sebelumnya">‹</button><figure><img id="lightboxImage" src="" alt=""><figcaption id="lightboxCaption"></figcaption></figure><button class="lightbox-arrow next" id="lightboxNext" aria-label="Berikutnya">›</button></div>
+  <script src="script.js"></script>
 </body>
-
 </html>
